@@ -1,8 +1,7 @@
 #include "MyClass.h"
 
-
 int main()
 {
-    MyClass myClass;
+    MyClass myClassObj;
     return 0;
 }

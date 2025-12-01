@@ -1,1 +1,1 @@
-add_library(${LIBRARY_NAME} STATIC "MyClass.cpp")
+add_library(MyClassLib STATIC MyClass.cpp)

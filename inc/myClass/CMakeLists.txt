@@ -1,1 +1,1 @@
-target_include_directories(${LIBRARY_NAME} PUBLIC "./")
+target_include_directories(MyClassLib PUBLIC "./")
